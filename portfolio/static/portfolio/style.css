@@ -38,6 +38,16 @@
     gap: 20px;
 }
 
+.lab-link{
+    color: #93c5fd;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.lab-link:hover{
+    color: #bfdbfe;
+}
+
 /* @media (max-width: 768px) {
     .profile {
         flex-direction: column;
